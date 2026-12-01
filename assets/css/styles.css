@@ -159,3 +159,11 @@ button,input,select{font:inherit}button{cursor:pointer}img{max-width:100%;height
 img.author-signature{display:block;width:12.5rem;max-width:100%;height:auto;margin-block:var(--s2);border-radius:0}
 @media(max-width:48rem){img.author-signature{width:10rem}}
 @media print{img.author-signature{display:none}}
+
+/* Cinematic editorial artwork: native proportions, no cropping or effects. */
+.editorial-artwork{margin:var(--s4) 0}
+.editorial-card-image,.editorial-hero-image{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:contain;border:1px solid var(--line);border-radius:var(--radius-sm)}
+.editorial-card-image{margin-bottom:1.2rem}
+.related .editorial-card-image{margin-bottom:.65rem}
+
+body[data-page-type="resource_hub"] .editorial-card-image{max-width:15rem;margin-inline:auto}
