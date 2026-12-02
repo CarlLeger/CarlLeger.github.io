@@ -31,7 +31,8 @@
         "methodology": "methode",
         "explain-the-choice-show-the-limits": "expliquer-les-choix-et-leurs-limites",
         "a-practical-plan-for-your-website": "un-plan-concret-pour-votre-site",
-        "need-a-second-technical-opinion": "besoin-dun-avis-technique"
+        "need-a-second-technical-opinion": "besoin-dun-avis-technique",
+        "performance-reviews": "performance-reviews"
       }
     },
     {
@@ -182,7 +183,8 @@
         "privacy-title": "privacy-title",
         "analytics-consent": "analytics-consent",
         "analytics-description": "analytics-description",
-        "consent-status": "consent-status"
+        "consent-status": "consent-status",
+        "performance-reviews": "performance-reviews"
       }
     },
     {
@@ -451,7 +453,8 @@
         "privacy-title": "privacy-title",
         "analytics-consent": "analytics-consent",
         "analytics-description": "analytics-description",
-        "consent-status": "consent-status"
+        "consent-status": "consent-status",
+        "performance-reviews": "performance-reviews"
       }
     },
     {
@@ -645,6 +648,116 @@
         "analytics-consent": "analytics-consent",
         "analytics-description": "analytics-description",
         "consent-status": "consent-status"
+      }
+    },
+    {
+      "en": "/resources/best/wordpress-performance/wp-rocket-vs-flyingpress/",
+      "fr": "/fr/ressources/meilleurs/performance-wordpress/wp-rocket-vs-flyingpress/",
+      "anchors": {
+        "top": "top",
+        "primary-nav": "primary-nav",
+        "main": "main",
+        "decision": "decision",
+        "methodology": "methodology",
+        "contents": "contents",
+        "continue-your-research": "continue-your-research",
+        "consent-banner": "consent-banner",
+        "consent-heading": "consent-heading",
+        "privacy-dialog": "privacy-dialog",
+        "privacy-title": "privacy-title",
+        "analytics-consent": "analytics-consent",
+        "analytics-description": "analytics-description",
+        "consent-status": "consent-status",
+        "at-a-glance": "at-a-glance",
+        "method": "method",
+        "images": "images",
+        "commerce": "commerce",
+        "configuration": "configuration",
+        "cost": "cost",
+        "scenarios": "scenarios",
+        "verdict": "verdict"
+      }
+    },
+    {
+      "en": "/resources/best/wp-rocket-review/",
+      "fr": "/fr/ressources/meilleurs/avis-wp-rocket/",
+      "anchors": {
+        "top": "top",
+        "primary-nav": "primary-nav",
+        "main": "main",
+        "decision": "decision",
+        "methodology": "methodology",
+        "contents": "contents",
+        "continue-your-research": "continue-your-research",
+        "consent-banner": "consent-banner",
+        "consent-heading": "consent-heading",
+        "privacy-dialog": "privacy-dialog",
+        "privacy-title": "privacy-title",
+        "analytics-consent": "analytics-consent",
+        "analytics-description": "analytics-description",
+        "consent-status": "consent-status",
+        "capabilities": "capabilities",
+        "images": "images",
+        "configuration": "configuration",
+        "commerce": "commerce",
+        "tradeoffs": "tradeoffs",
+        "cost": "cost",
+        "alternatives": "alternatives"
+      }
+    },
+    {
+      "en": "/resources/best/flyingpress-review/",
+      "fr": "/fr/ressources/meilleurs/avis-flyingpress/",
+      "anchors": {
+        "top": "top",
+        "primary-nav": "primary-nav",
+        "main": "main",
+        "decision": "decision",
+        "methodology": "methodology",
+        "contents": "contents",
+        "continue-your-research": "continue-your-research",
+        "consent-banner": "consent-banner",
+        "consent-heading": "consent-heading",
+        "privacy-dialog": "privacy-dialog",
+        "privacy-title": "privacy-title",
+        "analytics-consent": "analytics-consent",
+        "analytics-description": "analytics-description",
+        "consent-status": "consent-status",
+        "capabilities": "capabilities",
+        "cloud": "cloud",
+        "images": "images",
+        "redis": "redis",
+        "commerce": "commerce",
+        "tradeoffs": "tradeoffs",
+        "cost": "cost",
+        "alternatives": "alternatives"
+      }
+    },
+    {
+      "en": "/resources/best/imagify-review/",
+      "fr": "/fr/ressources/meilleurs/avis-imagify/",
+      "anchors": {
+        "top": "top",
+        "primary-nav": "primary-nav",
+        "main": "main",
+        "decision": "decision",
+        "methodology": "methodology",
+        "contents": "contents",
+        "continue-your-research": "continue-your-research",
+        "consent-banner": "consent-banner",
+        "consent-heading": "consent-heading",
+        "privacy-dialog": "privacy-dialog",
+        "privacy-title": "privacy-title",
+        "analytics-consent": "analytics-consent",
+        "analytics-description": "analytics-description",
+        "consent-status": "consent-status",
+        "capabilities": "capabilities",
+        "workflow": "workflow",
+        "backups": "backups",
+        "delivery": "delivery",
+        "overlap": "overlap",
+        "cost": "cost",
+        "tradeoffs": "tradeoffs"
       }
     }
   ]
