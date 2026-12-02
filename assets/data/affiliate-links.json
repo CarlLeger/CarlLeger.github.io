@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "verifiedOn": "2026-12-01",
+  "providers": {
+    "wp-rocket": {
+      "name": "WP Rocket",
+      "url": "https://www.awin1.com/cread.php?awinmid=52401&awinaffid=2719386&clickref=carlleger&ued=https%3A%2F%2Fwp-rocket.me%2F",
+      "destination": "https://wp-rocket.me/"
+    },
+    "flyingpress": {
+      "name": "FlyingPress",
+      "url": "https://flyingpress.com?aff=fffd",
+      "destination": "https://flyingpress.com"
+    },
+    "imagify": {
+      "name": "Imagify",
+      "url": "https://www.awin1.com/cread.php?awinmid=39910&awinaffid=2719386&clickref=carlleger&ued=https%3A%2F%2Fimagify.io%2F",
+      "destination": "https://imagify.io/"
+    }
+  }
+}
