@@ -40,6 +40,18 @@
 <script defer="" src="/assets/js/analytics.js">
 </script>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://carlleger.github.io/#person","name":"Carl Leger","url":"https://carlleger.github.io/","image":"https://carlleger.github.io/avatar.png","sameAs":["https://www.linkedin.com/in/carlleger/"]},{"@type":"WebSite","@id":"https://carlleger.github.io/#website","name":"Carl Leger","url":"https://carlleger.github.io/","publisher":{"@id":"https://carlleger.github.io/#person"},"inLanguage":["en-CA","fr-CA"]},{"@type":"WebPage","@id":"https://carlleger.github.io/resources/#webpage","url":"https://carlleger.github.io/resources/","name":"Resources for better website decisions","description":"Independent hosting comparisons, WordPress and WooCommerce performance guides, technical SEO tools and related platform resources.","inLanguage":"en-CA","isPartOf":{"@id":"https://carlleger.github.io/#website"},"about":{"@id":"https://carlleger.github.io/#person"}},{"@type":"BreadcrumbList","@id":"https://carlleger.github.io/resources/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://carlleger.github.io/"},{"@type":"ListItem","position":2,"name":"Resources for better website decisions","item":"https://carlleger.github.io/resources/"}]}]}</script>
+<style>
+/* Resource collection: reuse editorial grid, palette and borders without changing shared CSS. */
+#performance-reviews .resource-review-card{padding:0;min-width:0}
+#performance-reviews .resource-review-link{display:flex;flex-direction:column;align-items:stretch;gap:0;height:100%;font-size:1rem;text-decoration:none;color:var(--text);border-radius:var(--radius)}
+#performance-reviews .resource-review-image{display:block;width:100%;height:auto;aspect-ratio:480/252;object-fit:contain;border-radius:var(--radius) var(--radius) 0 0;background:var(--bg);border-bottom:1px solid var(--line)}
+#performance-reviews .resource-review-copy{display:flex;flex-direction:column;flex:1;padding:1.35rem}
+#performance-reviews .resource-review-copy h3{margin:.25rem 0 .75rem}
+#performance-reviews .resource-review-link:hover h3{color:var(--accent)}
+#performance-reviews .resource-review-copy .item-type{margin:0 0 .5rem}
+#performance-reviews .resource-review-action{margin-top:auto;padding-top:.25rem;color:var(--accent);font-size:.8125rem;font-weight:600}
+#performance-reviews .resource-review-link:focus-visible{outline-offset:5px}
+</style>
 </head>
 <body data-page-type="resource_hub">
 <a class="skip" href="#main">Skip to content</a>
@@ -149,7 +161,29 @@
 </div>
 </section>
 <section id="performance-reviews"><h2>WordPress performance product assessments</h2>
-<p><a href="/resources/best/wordpress-performance/wp-rocket-vs-flyingpress/">WP Rocket vs FlyingPress</a>: compare responsibilities before buying. The individual assessments explain configuration choices and limits.</p><ul><li><a href="/resources/best/wp-rocket-review/">WP Rocket review</a></li><li><a href="/resources/best/flyingpress-review/">FlyingPress review</a></li><li><a href="/resources/best/imagify-review/">Imagify review</a></li></ul></section>
+<p>Compare responsibilities before buying. These documented assessments explain settings, limitations and configurations for different website requirements.</p>
+<div class="editorial-grid">
+<article class="editorial-item resource-review-card">
+<a class="resource-review-link" href="/resources/best/wordpress-performance/wp-rocket-vs-flyingpress/">
+<img class="resource-review-image" src="/assets/images/editorial/wordpress-performance/wp-rocket-vs-flyingpress-480.webp" srcset="/assets/images/editorial/wordpress-performance/wp-rocket-vs-flyingpress-320.webp 320w, /assets/images/editorial/wordpress-performance/wp-rocket-vs-flyingpress-480.webp 480w, /assets/images/editorial/wordpress-performance/wp-rocket-vs-flyingpress-768.webp 768w, /assets/images/editorial/wordpress-performance/wp-rocket-vs-flyingpress-1200.webp 1200w, /assets/images/editorial/wordpress-performance/wp-rocket-vs-flyingpress-1731.webp 1731w" sizes="auto, (max-width: 48rem) calc(min(74ch, calc(100vw - clamp(2.5rem, 6vw, 5rem))) - 2px), calc((74ch - 1rem) / 2 - 2px)" width="480" height="252" loading="lazy" decoding="async" fetchpriority="low" alt="Fictional technology lab with orange WP Rocket and blue FlyingPress installations facing each other.">
+<div class="resource-review-copy"><p class="item-type">Plugin comparison</p><h3>WP Rocket vs FlyingPress</h3><p>Compare caching, image optimization and WooCommerce responsibilities before choosing a configuration.</p><span class="resource-review-action">Read the comparison <span aria-hidden="true">→</span></span></div>
+</a></article>
+<article class="editorial-item resource-review-card">
+<a class="resource-review-link" href="/resources/best/wp-rocket-review/">
+<img class="resource-review-image" src="/assets/images/editorial/wordpress-performance/wp-rocket-review-480.webp" srcset="/assets/images/editorial/wordpress-performance/wp-rocket-review-320.webp 320w, /assets/images/editorial/wordpress-performance/wp-rocket-review-480.webp 480w, /assets/images/editorial/wordpress-performance/wp-rocket-review-768.webp 768w, /assets/images/editorial/wordpress-performance/wp-rocket-review-1200.webp 1200w, /assets/images/editorial/wordpress-performance/wp-rocket-review-1730.webp 1730w" sizes="auto, (max-width: 48rem) calc(min(74ch, calc(100vw - clamp(2.5rem, 6vw, 5rem))) - 2px), calc((74ch - 1rem) / 2 - 2px)" width="480" height="252" loading="lazy" decoding="async" fetchpriority="low" alt="Fictional orange-lit WP Rocket technology chamber with floating cache layers.">
+<div class="resource-review-copy"><p class="item-type">Caching assessment</p><h3>WP Rocket Review</h3><p>Review cache exclusions, resource optimization, image-tool choices and licensing considerations.</p><span class="resource-review-action">Read the review <span aria-hidden="true">→</span></span></div>
+</a></article>
+<article class="editorial-item resource-review-card">
+<a class="resource-review-link" href="/resources/best/flyingpress-review/">
+<img class="resource-review-image" src="/assets/images/editorial/wordpress-performance/flyingpress-review-480.webp" srcset="/assets/images/editorial/wordpress-performance/flyingpress-review-320.webp 320w, /assets/images/editorial/wordpress-performance/flyingpress-review-480.webp 480w, /assets/images/editorial/wordpress-performance/flyingpress-review-768.webp 768w, /assets/images/editorial/wordpress-performance/flyingpress-review-1200.webp 1200w, /assets/images/editorial/wordpress-performance/flyingpress-review-1731.webp 1731w" sizes="auto, (max-width: 48rem) calc(min(74ch, calc(100vw - clamp(2.5rem, 6vw, 5rem))) - 2px), calc((74ch - 1rem) / 2 - 2px)" width="480" height="252" loading="lazy" decoding="async" fetchpriority="low" alt="Fictional FlyingPress installation with blue energy flowing through glass cylinders.">
+<div class="resource-review-copy"><p class="item-type">Performance assessment</p><h3>FlyingPress Review</h3><p>Explore page optimization, image processing, Redis requirements and optional CDN responsibilities.</p><span class="resource-review-action">Read the review <span aria-hidden="true">→</span></span></div>
+</a></article>
+<article class="editorial-item resource-review-card">
+<a class="resource-review-link" href="/resources/best/imagify-review/">
+<img class="resource-review-image" src="/assets/images/editorial/wordpress-performance/imagify-review-480.webp" srcset="/assets/images/editorial/wordpress-performance/imagify-review-320.webp 320w, /assets/images/editorial/wordpress-performance/imagify-review-480.webp 480w, /assets/images/editorial/wordpress-performance/imagify-review-768.webp 768w, /assets/images/editorial/wordpress-performance/imagify-review-1200.webp 1200w, /assets/images/editorial/wordpress-performance/imagify-review-1731.webp 1731w" sizes="auto, (max-width: 48rem) calc(min(74ch, calc(100vw - clamp(2.5rem, 6vw, 5rem))) - 2px), calc((74ch - 1rem) / 2 - 2px)" width="480" height="252" loading="lazy" decoding="async" fetchpriority="low" alt="Fictional Imagify chamber transforming layered landscape images into smaller visual data.">
+<div class="resource-review-copy"><p class="item-type">Image optimization</p><h3>Imagify Review</h3><p>Assess compression, WebP and AVIF delivery, quotas and the visual checks an image workflow needs.</p><span class="resource-review-action">Read the review <span aria-hidden="true">→</span></span></div>
+</a></article>
+</div></section>
 <section id="technical-seo">
 <h2 id="technical-seo-2">Technical SEO</h2>
 <div class="editorial-grid">
