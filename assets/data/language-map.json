@@ -759,6 +759,37 @@
         "cost": "cost",
         "tradeoffs": "tradeoffs"
       }
+    },
+    {
+      "en": "/resources/best/brandify-review/",
+      "fr": "/fr/ressources/meilleurs/avis-brandify/",
+      "anchors": {
+        "top": "top",
+        "primary-nav": "primary-nav",
+        "main": "main",
+        "review-title": "review-title",
+        "verdict": "verdict",
+        "identity": "identity",
+        "services": "services",
+        "fit": "fit",
+        "pricing": "pricing",
+        "inquiry": "inquiry",
+        "measurement": "measurement",
+        "limits": "limits",
+        "alternatives": "alternatives",
+        "checklist": "checklist",
+        "methodology": "methodology",
+        "conclusion": "conclusion",
+        "sources": "sources",
+        "related-reading": "related-reading",
+        "consent-banner": "consent-banner",
+        "consent-heading": "consent-heading",
+        "privacy-dialog": "privacy-dialog",
+        "privacy-title": "privacy-title",
+        "analytics-consent": "analytics-consent",
+        "analytics-description": "analytics-description",
+        "consent-status": "consent-status"
+      }
     }
   ]
 }

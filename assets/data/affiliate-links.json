@@ -16,6 +16,14 @@
       "name": "Imagify",
       "url": "https://www.awin1.com/cread.php?awinmid=39910&awinaffid=2719386&clickref=carlleger&ued=https%3A%2F%2Fimagify.io%2F",
       "destination": "https://imagify.io/"
+    },
+    "brandify": {
+      "name": "Brandify",
+      "url": "https://www.awin1.com/cread.php?awinmid=130919&awinaffid=2719386",
+      "destination": "https://brandify.io/",
+      "verifiedOn": "2026-12-07",
+      "activation": "pending-owner-approval",
+      "note": "No active sponsored placement. Confirm payment exposure acceptance, current terms and default destination before activating. Preserve the owner-supplied URL exactly; no ued or clickref added."
     }
   }
 }
