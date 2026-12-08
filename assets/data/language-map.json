@@ -184,7 +184,8 @@
         "analytics-consent": "analytics-consent",
         "analytics-description": "analytics-description",
         "consent-status": "consent-status",
-        "performance-reviews": "performance-reviews"
+        "performance-reviews": "performance-reviews",
+        "email-marketing": "email-marketing"
       }
     },
     {
@@ -789,6 +790,40 @@
         "analytics-consent": "analytics-consent",
         "analytics-description": "analytics-description",
         "consent-status": "consent-status"
+      }
+    },
+    {
+      "en": "/resources/best/mailpoet-review/",
+      "fr": "/fr/ressources/meilleurs/avis-mailpoet/",
+      "anchors": {
+        "top": "top",
+        "primary-nav": "primary-nav",
+        "main": "main",
+        "review-title": "review-title",
+        "sources": "sources",
+        "related-reading": "related-reading",
+        "consent-banner": "consent-banner",
+        "consent-heading": "consent-heading",
+        "privacy-dialog": "privacy-dialog",
+        "privacy-title": "privacy-title",
+        "analytics-consent": "analytics-consent",
+        "analytics-description": "analytics-description",
+        "consent-status": "consent-status",
+        "verdict": "verdict",
+        "identity": "identity",
+        "fit": "fit",
+        "wordpress": "wordpress",
+        "automation": "automation",
+        "woocommerce": "woocommerce",
+        "pricing": "pricing",
+        "delivery": "delivery",
+        "operations": "operations",
+        "limits": "limits",
+        "migration": "migration",
+        "alternatives": "alternatives",
+        "checklist": "checklist",
+        "methodology": "methodology",
+        "conclusion": "conclusion"
       }
     }
   ]

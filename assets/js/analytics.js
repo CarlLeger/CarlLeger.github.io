@@ -108,7 +108,7 @@
       if (initialized) location.reload();
     }
   });
-  const providers = { brandify: ['www.awin1.com'], 'wp-rocket': ['www.awin1.com'], imagify: ['www.awin1.com'], cloudways: ['www.cloudways.com', 'cloudways.com'], kinsta: ['kinsta.com'], wpengine: ['www.wqwln8trk.com'],
+  const providers = { mailpoet: ['www.awin1.com'], brandify: ['www.awin1.com'], 'wp-rocket': ['www.awin1.com'], imagify: ['www.awin1.com'], cloudways: ['www.cloudways.com', 'cloudways.com'], kinsta: ['kinsta.com'], wpengine: ['www.wqwln8trk.com'],
     siteground: ['www.siteground.com', 'world.siteground.com'], hostingdotcom: ['hosting.com'], flyingpress: ['flyingpress.com'],
     shopify: ['shopify.pxf.io'], teachable: ['partnerstack.teachable.com'] };
   const pageTypes = ['home', 'resource_hub', 'hosting_review', 'hosting_hub', 'hosting_comparison', 'guide', 'service', 'about', 'contact', 'case_study'];

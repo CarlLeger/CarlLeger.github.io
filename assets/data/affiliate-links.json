@@ -24,6 +24,14 @@
       "verifiedOn": "2026-12-07",
       "activation": "active",
       "note": "Owner-authorized editorial affiliate links. Awin membership and default tracking link checked on 2026-12-07. Program eligibility and validation determine commissions; payment is not guaranteed. Preserve this URL exactly; no added parameters."
+    },
+    "mailpoet": {
+      "name": "MailPoet",
+      "url": "https://www.awin1.com/cread.php?awinmid=91305&awinaffid=2719386",
+      "destination": "https://www.mailpoet.com/affiliate-discount",
+      "verifiedOn": "2026-12-07",
+      "activation": "active",
+      "note": "Owner-authorized URL matches the default link in Awin advertiser 91305; membership Joined and link Online observed read-only. Commissions require merchant validation; attribution-duration and recurring-payment conditions conflict across sources and remain NOT VERIFIED. No test affiliate request."
     }
   }
 }
