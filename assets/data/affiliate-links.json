@@ -19,11 +19,11 @@
     },
     "brandify": {
       "name": "Brandify",
-      "url": "https://www.awin1.com/cread.php?awinmid=130919&awinaffid=2719386",
-      "destination": "https://brandify.io/",
-      "verifiedOn": "2026-12-07",
+      "url": "https://www.awin1.com/cread.php?awinmid=130919&awinaffid=2719386&ued=https%3A%2F%2Fbrandify.io%2Ftargeting-plan%2F",
+      "destination": "https://brandify.io/targeting-plan/",
+      "verifiedOn": "2026-12-08",
       "activation": "active",
-      "note": "Owner-authorized editorial affiliate links. Awin membership and default tracking link checked on 2026-12-07. Program eligibility and validation determine commissions; payment is not guaranteed. Preserve this URL exactly; no added parameters."
+      "note": "Merchant-supplied targeting-plan URL in direct message dated 2026-12-06; Awin Joined, Online, U.S. region and USD rate range checked 2026-12-08. Preserve this exact URL and attribution; no added parameters. Eligibility, validation and advertiser funding determine payment."
     },
     "mailpoet": {
       "name": "MailPoet",
