@@ -32,6 +32,14 @@
       "verifiedOn": "2026-12-07",
       "activation": "active",
       "note": "Owner-authorized URL matches the default link in Awin advertiser 91305; membership Joined and link Online observed read-only. Commissions require merchant validation; attribution-duration and recurring-payment conditions conflict across sources and remain NOT VERIFIED. No test affiliate request."
+    },
+    "teachable": {
+      "name": "Teachable",
+      "url": "https://partnerstack.teachable.com/3nc2i236s3a9",
+      "destination": "https://teachable.com/pricing",
+      "verifiedOn": "2026-12-10",
+      "activation": "active",
+      "note": "Existing 16 placements match the referral URL displayed in authenticated PartnerStack on 2026-12-10. Program offer: 30% of new-customer subscription fees for the first year; public cookie window 30 days. Preserve URL and identifier exactly. Eligible plans, attribution model, geographic restrictions, validation and payout conditions are not fully verified; no approved commission or payout guaranteed. No affiliate request executed."
     }
   }
 }
