@@ -825,6 +825,43 @@
         "methodology": "methodology",
         "conclusion": "conclusion"
       }
+    },
+    {
+      "en": "/resources/best/brizy-review/",
+      "fr": "/fr/ressources/meilleurs/avis-brizy/",
+      "anchors": {
+        "top": "top",
+        "primary-nav": "primary-nav",
+        "main": "main",
+        "review-title": "review-title",
+        "language-options": "language-options",
+        "verdict": "verdict",
+        "fit": "fit",
+        "wordpress-cloud": "wordpress-cloud",
+        "wordpress": "wordpress",
+        "cloud": "cloud",
+        "ai": "ai",
+        "pricing": "pricing",
+        "hosting-ownership": "hosting-ownership",
+        "seo": "seo",
+        "woocommerce": "woocommerce",
+        "performance": "performance",
+        "pros-cons": "pros-cons",
+        "alternatives": "alternatives",
+        "checklist": "checklist",
+        "faq": "faq",
+        "methodology": "methodology",
+        "conclusion": "conclusion",
+        "sources": "sources",
+        "related-reading": "related-reading",
+        "consent-banner": "consent-banner",
+        "consent-heading": "consent-heading",
+        "privacy-dialog": "privacy-dialog",
+        "privacy-title": "privacy-title",
+        "analytics-consent": "analytics-consent",
+        "analytics-description": "analytics-description",
+        "consent-status": "consent-status"
+      }
     }
   ]
 }
