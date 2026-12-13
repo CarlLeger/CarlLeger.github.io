@@ -40,6 +40,14 @@
       "verifiedOn": "2026-12-10",
       "activation": "active",
       "note": "Existing 16 placements match the referral URL displayed in authenticated PartnerStack on 2026-12-10. Program offer: 30% of new-customer subscription fees for the first year; public cookie window 30 days. Preserve URL and identifier exactly. Eligible plans, attribution model, geographic restrictions, validation and payout conditions are not fully verified; no approved commission or payout guaranteed. No affiliate request executed."
+    },
+    "brizy": {
+      "name": "Brizy",
+      "url": "https://www.awin1.com/cread.php?awinmid=26663&awinaffid=2719386",
+      "destination": "https://www.brizy.io/",
+      "verifiedOn": "2026-12-12",
+      "activation": "active",
+      "note": "Owner-authorized exact default Awin link, advertiser 26663. Verified programme: 30% on eligible qualifying new purchases; 30-day cookie. Product-level exclusions and Canadian/international transaction eligibility remain unconfirmed. No recurring commission claim or affiliate request."
     }
   }
 }
