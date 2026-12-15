@@ -1,0 +1,73 @@
+name: GSC ownership protection
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["pages build and deployment", "pages-build-deployment"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: '17 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gsc-ownership-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  integrity:
+    name: GSC source and Pages artifact integrity
+    if: github.event_name == 'pull_request' || github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Positive and isolated failure simulations
+        run: python3 -m unittest discover -s .github/tests -v
+      - name: Validate source and explicit editorial inventory
+        run: python3 .github/scripts/gsc_ownership.py validate --root .
+      # Mirrors the existing legacy Pages build; deliberately does not deploy.
+      - uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697 # v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Validate generated site
+        run: python3 .github/scripts/gsc_ownership.py validate --root _site
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          name: gsc-ownership-candidate
+          path: _site
+          retention-days: 1
+      - name: Inspect exact Pages archive produced by the upload action
+        run: python3 .github/scripts/gsc_ownership.py artifact "$RUNNER_TEMP/artifact.tar"
+
+  monitor:
+    name: GSC public and authorized API monitoring
+    if: >-
+      github.repository == 'CarlLeger/CarlLeger.github.io' &&
+      ((github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      github.event.workflow_run.head_repository.full_name == github.repository) ||
+      github.event_name == 'schedule' ||
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Never check out a triggering PR/head or consume its artifacts with secrets.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check public assets and optional read-only Search Console grant
+        env:
+          GSC_OAUTH_CLIENT_ID: ${{ secrets.GSC_OAUTH_CLIENT_ID }}
+          GSC_OAUTH_CLIENT_SECRET: ${{ secrets.GSC_OAUTH_CLIENT_SECRET }}
+          GSC_OAUTH_REFRESH_TOKEN: ${{ secrets.GSC_OAUTH_REFRESH_TOKEN }}
+        run: python3 .github/scripts/gsc_ownership.py monitor
