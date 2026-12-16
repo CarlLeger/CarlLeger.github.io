@@ -50,3 +50,5 @@ ga4-exports/
 !/.env.example
 /.aws/
 /.codex/
+__pycache__/
+*.pyc

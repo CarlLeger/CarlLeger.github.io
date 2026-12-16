@@ -86,7 +86,21 @@
         "privacy-title": "privacy-title",
         "analytics-consent": "analytics-consent",
         "analytics-description": "analytics-description",
-        "consent-status": "consent-status"
+        "consent-status": "consent-status",
+        "contact-inquiry": "contact-inquiry",
+        "contact-inquiry-form": "contact-inquiry-form",
+        "form-availability": "form-availability",
+        "full-name": "full-name",
+        "contact-email": "contact-email",
+        "company": "company",
+        "website": "website",
+        "inquiry-category": "inquiry-category",
+        "requested-service": "requested-service",
+        "inquiry-message": "inquiry-message",
+        "message-help": "message-help",
+        "website-extra": "website-extra",
+        "form-privacy": "form-privacy",
+        "inquiry-status": "inquiry-status"
       }
     },
     {
@@ -506,7 +520,20 @@
         "privacy-title": "privacy-title",
         "analytics-consent": "analytics-consent",
         "analytics-description": "analytics-description",
-        "consent-status": "consent-status"
+        "consent-status": "consent-status",
+        "pricing": "pricing",
+        "editorial-independence": "editorial-independence",
+        "seo-consultation": "seo-consultation",
+        "express-seo-diagnostic": "express-seo-diagnostic",
+        "technical-seo-audit": "technical-seo-audit",
+        "core-web-vitals": "core-web-vitals",
+        "seo-architecture": "seo-architecture",
+        "wordpress-optimization": "wordpress-optimization",
+        "woocommerce-optimization": "woocommerce-optimization",
+        "analytics-configuration": "analytics-configuration",
+        "website-development": "website-development",
+        "affiliate-architecture": "affiliate-architecture",
+        "custom-consulting": "custom-consulting"
       }
     },
     {

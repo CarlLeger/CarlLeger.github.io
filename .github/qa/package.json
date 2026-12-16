@@ -1,0 +1,12 @@
+{
+  "name": "carlleger-private-release-qa",
+  "private": true,
+  "type": "module",
+  "description": "Optional engineering tools; excluded from the Pages site. No runtime dependency.",
+  "dependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "chrome-launcher": "1.2.3",
+    "lighthouse": "13.6.0",
+    "playwright-core": "1.65.1"
+  }
+}
