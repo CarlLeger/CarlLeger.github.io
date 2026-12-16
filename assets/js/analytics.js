@@ -118,6 +118,26 @@
     const value = a.dataset.ctaLocation || a.closest('[data-cta-location]')?.dataset.ctaLocation;
     return locations.includes(value) ? value : (a.closest('header.site-header') ? 'header' : a.closest('footer.site-footer') ? 'footer' : 'content');
   };
+  const serviceIds = ['seo-consultation', 'express-seo-diagnostic', 'technical-seo-audit', 'core-web-vitals',
+    'seo-architecture', 'wordpress-optimization', 'woocommerce-optimization', 'analytics-configuration',
+    'website-development', 'affiliate-architecture', 'custom-consulting', 'digital-growth'];
+  const inquiryCategories = ['partnership', 'editorial', 'seo-services', 'professional', 'other'];
+  // Read-only owner-session verification, 2026-12-15: automatic Form interactions are off
+  // on the CarlLeger GitHub Pages stream G-3KXQFTWTBD. Recheck before release.
+  // No live property or consent setting is changed by this module.
+  const MANUAL_FORM_START_RELEASED = true;
+  const leadEvents = ['form_start', 'contact_form_submit_attempt', 'generate_lead', 'contact_form_error'];
+  const errorTypes = ['validation', 'provider', 'network', 'timeout', 'rate_limit', 'unexpected_response'];
+  window.clTrackLeadEvent = (name, details = {}) => {
+    if (!leadEvents.includes(name) || (name === 'form_start' && !MANUAL_FORM_START_RELEASED)
+      || details.form_id !== 'contact-inquiry' || !document.getElementById('contact-inquiry-form')
+      || !production || choice !== true || !initialized || window[disabledKey]) return;
+    const values = { form_id: 'contact-inquiry', page_language: fr ? 'fr-CA' : 'en-CA', page_type: pageType,
+      service_id: serviceIds.includes(details.service_id) ? details.service_id : 'unspecified',
+      inquiry_category: inquiryCategories.includes(details.inquiry_category) ? details.inquiry_category : 'unspecified' };
+    if (name === 'contact_form_error') values.error_type = errorTypes.includes(details.error_type) ? details.error_type : 'unexpected_response';
+    window.gtag('event', name, { ...values, transport_type: 'beacon' });
+  };
   const dispatch = event => {
     if ((event.type === 'click' && event.button !== 0) || (event.type === 'auxclick' && event.button !== 1)) return;
     if (!event.isTrusted || event.defaultPrevented || !production || choice !== true || !initialized || window[disabledKey]) return;
@@ -130,6 +150,12 @@
     let name, values;
     if (a.relList.contains('sponsored') && providers[provider]?.includes(url.hostname) && /^https?:$/.test(url.protocol)) {
       name = 'affiliate_click'; values = { provider, page_type: pageType, cta_location: where, link_domain: url.hostname };
+    } else if ((url.origin === location.origin || url.origin === 'https://carlleger.github.io')
+      && /^\/(?:fr\/)?contact\/$/.test(url.pathname)) {
+      const service = a.dataset.serviceCta;
+      name = serviceIds.includes(service) ? 'service_cta_click' : 'contact_cta_click';
+      values = { page_type: pageType, page_language: fr ? 'fr-CA' : 'en-CA', cta_location: where };
+      if (name === 'service_cta_click') values.service_id = service;
     } else if (url.protocol === 'mailto:' || (url.hostname === 'www.linkedin.com' && url.pathname.replace(/\/$/, '') === '/in/carlleger')) {
       name = 'contact_click'; values = { contact_method: url.protocol === 'mailto:' ? 'email' : 'linkedin', page_type: pageType };
     } else if ((url.origin === location.origin || url.hostname === 'carlleger.github.io') && /\/cloudways-vs-(kinsta|wp-engine|siteground)\/$/.test(url.pathname)) {
