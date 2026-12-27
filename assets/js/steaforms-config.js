@@ -5,9 +5,9 @@
 (() => {
   'use strict';
   const config = Object.freeze({
-    enabled: false,
+    enabled: true,
     verificationStatus: 'verified',
-    privacyNoticeApproved: false,
+    privacyNoticeApproved: true,
     analyticsApproved: false,
     pageOrigin: 'https://carlleger.github.io',
     apiOrigin: 'https://steaforms-staging.carlleger-dev.workers.dev',
