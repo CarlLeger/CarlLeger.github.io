@@ -10,7 +10,8 @@
   const disabledKey = 'ga-disable-' + ID;
   window[disabledKey] = true;
   const params = new URLSearchParams(location.search);
-  const production = MEASUREMENT_RELEASED && location.protocol === 'https:' && location.hostname === 'carlleger.github.io'
+  const contactMeasurementApproved = !document.querySelector('[data-steaforms-root]') || window.clSteaFormsConfig?.analyticsApproved === true;
+  const production = contactMeasurementApproved && MEASUREMENT_RELEASED && location.protocol === 'https:' && location.hostname === 'carlleger.github.io'
     && !['preview', 'cl_preview', 'dev', 'debug', 'draft', 'staging'].some(key => params.has(key))
     && params.get('analytics') !== 'off' && !navigator.webdriver;
   const banner = document.getElementById('consent-banner'), dialog = document.getElementById('privacy-dialog');
@@ -141,6 +142,18 @@
     } else return;
     window.gtag('event', name, { ...values, transport_type: 'beacon' });
   };
+  // This closure alone controls consent. The form calls it only after durable success.
+  // No event is queued while denied; later consent never replays a past inquiry.
+  let leadReported = false;
+  window.clTrackSteaFormsLead = () => {
+    if (leadReported || !production || choice !== true || !initialized || window[disabledKey]
+      || pageType !== 'contact' || !document.querySelector('[data-steaforms-root]')) return false;
+    window.gtag('event', 'generate_lead', { page_type: 'contact', form_type: 'contact',
+      form_language: fr ? 'fr' : 'en', transport_type: 'beacon' });
+    leadReported = true;
+    return true;
+  };
   document.addEventListener('click', dispatch);
   document.addEventListener('auxclick', dispatch);
 })();
+

@@ -1,0 +1,91 @@
+/* Scoped to the optional component; existing controls and design stay intact. */
+[data-steaforms-root][hidden] {
+  display: none !important;
+}
+.sf-enabled [data-steaforms-root][hidden] {
+  display: block !important;
+}
+.sf-panel {
+  max-inline-size: 56rem;
+}
+.sf-panel fieldset {
+  min-inline-size: 0;
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.sf-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.sf-field {
+  min-inline-size: 0;
+}
+.sf-field-wide {
+  grid-column: 1 / -1;
+}
+.sf-field label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 650;
+  margin-block-end: 0.5rem;
+}
+.sf-field input,
+.sf-field textarea {
+  display: block;
+  inline-size: 100%;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  min-block-size: 48px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 0.7rem 0.8rem;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  line-height: 1.5;
+}
+.sf-field textarea {
+  resize: vertical;
+  min-block-size: 10rem;
+}
+.sf-field [aria-invalid='true'] {
+  outline: 2px solid var(--accent-strong);
+  outline-offset: 2px;
+}
+.sf-error {
+  margin-block: 0.5rem 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.sf-panel .sf-status {
+  min-block-size: 6rem;
+  overflow-wrap: anywhere;
+}
+.sf-panel .sf-challenge {
+  min-block-size: 78px;
+  max-inline-size: 100%;
+  margin-block: 1rem;
+}
+.sf-panel [data-sf-retry][hidden] {
+  display: none;
+}
+.sf-panel button:disabled {
+  cursor: default;
+  opacity: 0.75;
+}
+.sf-honeypot {
+  display: none;
+}
+@media (max-width: 48rem) {
+  .sf-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 30rem) {
+  .sf-panel .sf-challenge {
+    min-block-size: 150px;
+  }
+}
+/* No animation, font, framework or third-party CSS. Native focus style preserved. */
