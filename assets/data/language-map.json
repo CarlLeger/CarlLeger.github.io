@@ -86,7 +86,18 @@
         "privacy-title": "privacy-title",
         "analytics-consent": "analytics-consent",
         "analytics-description": "analytics-description",
-        "consent-status": "consent-status"
+        "consent-status": "consent-status",
+        "steaforms-contact": "steaforms-contact",
+        "sf-heading": "sf-heading",
+        "sf-form": "sf-form",
+        "sf-name": "sf-name",
+        "sf-email": "sf-email",
+        "sf-message": "sf-message",
+        "sf-help": "sf-help",
+        "sf-extra": "sf-extra",
+        "sf-privacy": "sf-privacy",
+        "sf-status": "sf-status",
+        "sf-privacy-details": "sf-privacy-details"
       }
     },
     {
